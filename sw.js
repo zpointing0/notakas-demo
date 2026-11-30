@@ -1,4 +1,4 @@
-const CACHE_NAME = 'notakas-pwa-v6';
+const CACHE_NAME = 'notakas-pwa-v7';
 const PRECACHE_ASSETS = [
   './',
   './index.html',
@@ -6,10 +6,10 @@ const PRECACHE_ASSETS = [
   './app.js',
   './manifest.json',
   './favicon.png',
-  './icons/icon-192.png',
-  './icons/icon-512.png',
-  './icons/icon-maskable-192.png',
-  './icons/icon-maskable-512.png'
+  './icons/logo-192.png',
+  './icons/logo-512.png',
+  './icons/logo-maskable-192.png',
+  './icons/logo-maskable-512.png'
 ];
 
 self.addEventListener('install', (event) => {
