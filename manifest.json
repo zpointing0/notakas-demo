@@ -1,0 +1,34 @@
+{
+  "id": "./",
+  "name": "NotaKas - Kas & Struk Ringkas",
+  "short_name": "NotaKas",
+  "description": "Aplikasi pencatatan kas harian, rekap arus kas 7 hari, dan struk digital ringan untuk usaha kecil dan freelancer.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F6F6F6",
+  "theme_color": "#18181B",
+  "lang": "id",
+  "categories": ["finance", "business", "productivity"],
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
