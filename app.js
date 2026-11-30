@@ -832,7 +832,7 @@
       return;
     }
 
-    var limit = Math.min(5, sorted.length);
+    var limit = Math.min(4, sorted.length);
     for (var j = 0; j < limit; j++) {
       recentEl.appendChild(createLedgerRow(sorted[j]));
     }
@@ -877,15 +877,15 @@
 
     var ns = 'http://www.w3.org/2000/svg';
     var svg = document.createElementNS(ns, 'svg');
-    svg.setAttribute('viewBox', '0 0 480 220');
+    svg.setAttribute('viewBox', '0 0 480 184');
     svg.setAttribute('class', 'chart-svg');
     svg.setAttribute('role', 'img');
     svg.setAttribute('aria-label', 'Grafik arus kas tujuh hari terakhir');
 
     var leftPad = 48;
     var rightEdge = 468;
-    var topY = 20;
-    var bottomY = 176;
+    var topY = 14;
+    var bottomY = 146;
     var height = bottomY - topY;
 
     // Sumbu Y + Garis panduan horizontal
@@ -955,7 +955,7 @@
 
         var xLabel = document.createElementNS(ns, 'text');
         xLabel.setAttribute('x', String(Math.round(centerX)));
-        xLabel.setAttribute('y', '200');
+        xLabel.setAttribute('y', '168');
         xLabel.setAttribute('text-anchor', 'middle');
         xLabel.setAttribute('fill', idx === buckets.length - 1 ? '#111214' : '#8A8C94');
         xLabel.setAttribute('font-size', '10.5');
